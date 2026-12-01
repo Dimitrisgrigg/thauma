@@ -23,16 +23,20 @@ a{color:var(--accent)}
 <p>Thauma is a reading app. It has no accounts, no ads and no analytics, and it never asks who you are. This page explains what data is involved when you use it.</p>
 
 <h2>What stays on your device</h2>
-<p>Your chosen interests, daily goal, reading history, liked and saved lessons, streak and appearance setting are stored only on your iPhone, inside the app. They are never uploaded. Deleting the app deletes them.</p>
+<p>Your chosen interests, daily goal, reading history, liked and saved lessons, streak, narration voice and appearance setting are stored only on your iPhone, inside the app. They are never uploaded. Deleting the app deletes them.</p>
 
 <h2>What is sent to Thauma's server</h2>
 <p>Lessons come from Thauma's own library, which runs on Cloudflare. To show your feed the app asks that server for lessons in a category. Like any server, it sees your IP address while it answers.</p>
 <p>When you ask for a lesson on a subject of your own, the words you typed are sent to the server so the lesson can be written. The subject and the finished lesson are then kept in the shared library, where other readers may be shown the lesson. Nothing that identifies you is stored with them: no name, no account, no device identifier. Please do not type personal information into the search box.</p>
 <p>To stop abuse, the server keeps a count of how many new lessons were requested from each network address per day. It stores a scrambled, one-way code in place of the address itself, and deletes these counts after two days.</p>
 <p>If you report a problem with a lesson, the server records that the lesson was flagged. It does not record who flagged it.</p>
+<p>When you open a lesson's key points or listen to a lesson, the app asks the server for that lesson's summary or narration by the lesson's code. Key points and narrations are made once and kept for every reader, so nothing about you is stored with them. The same daily count by scrambled network address, deleted after two days, limits how many are made.</p>
+
+<h2>Narration</h2>
+<p>Narrations are read by a natural voice from a text-to-speech service run through Cloudflare (Inworld or Deepgram). The server sends the service only the text of the lesson, never anything about you. Narrations are saved on your iPhone so they replay without downloading again; deleting the app deletes them. If the natural voice isn't available, your iPhone's built-in voice reads the lesson on the device itself.</p>
 
 <h2>The AI service</h2>
-<p>New lessons are researched and written by an AI model, Claude, made by Anthropic. When a lesson is written, the server sends Anthropic the subject of the lesson and nothing about you. Anthropic handles that under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The first time you ask for a lesson, the app tells you this and asks you to confirm before anything is sent.</p>
+<p>New lessons and their key points are researched and written by an AI model, Claude, made by Anthropic. When a lesson or its key points are written, the server sends Anthropic the subject or the lesson's text and nothing about you. Anthropic handles that under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The first time you ask for a lesson, the app tells you this and asks you to confirm before anything is sent.</p>
 <p>AI-written lessons can contain mistakes. Each one lists the web pages it drew on so you can check them.</p>
 
 <h2>Requests to Wikipedia and other sites</h2>
